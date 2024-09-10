@@ -11,10 +11,16 @@
     <Filter Include="Остальное">
       <UniqueIdentifier>{7e4a32c5-f18a-4f3c-9167-8fa8934c086a}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Скрипты\Консоль">
+      <UniqueIdentifier>{b18f207d-2e8c-4c2e-929d-27430e6f5d00}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp">
       <Filter>Скрипты\Сердце движка</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomConsole.cpp">
+      <Filter>Скрипты\Консоль</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -25,6 +31,9 @@
   <ItemGroup>
     <ClInclude Include="Info.h">
       <Filter>Скрипты\Сердце движка</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomConsole.h">
+      <Filter>Скрипты\Консоль</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
